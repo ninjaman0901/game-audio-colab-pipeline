@@ -1,0 +1,31 @@
+{
+  "name": "game-audio-colab-pipeline",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI for incremental game audio (voice/BGM/SFX) manifest diffing and Colab notebook batch generation.",
+  "type": "module",
+  "license": "MIT",
+  "main": "src/delta.mjs",
+  "exports": {
+    ".": "./src/delta.mjs",
+    "./notebook": "./src/notebook.mjs"
+  },
+  "bin": {
+    "game-audio-pipeline": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "gamedev",
+    "audio",
+    "tts",
+    "bgm",
+    "sfx",
+    "colab",
+    "manifest",
+    "incremental"
+  ]
+}
